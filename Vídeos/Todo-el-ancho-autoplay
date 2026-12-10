@@ -1,0 +1,96 @@
+
+<style>
+    .voc-video-wrapper-estandar {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        margin: 0 auto;
+        background-color: #000;
+        overflow: hidden;
+    }
+
+    .voc-video-wrapper-estandar video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center bottom;
+        display: block;
+    }
+
+    .voc-video-fig-estandar {
+        margin: 0;
+    }
+
+    @media (max-width: 768px) {
+        .voc-video-wrapper-estandar {
+            height: auto;
+            max-height: none;
+            aspect-ratio: 16 / 9;
+        }
+    }
+</style>
+
+
+
+<figure class="voc-video-fig-estandar">
+    <div class="voc-video-wrapper-estandar">
+        <video
+            src="http://cdn.diariovasco.com/diariovasco/videos/orbital-reflect.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            webkit-playsinline
+            preload="auto"
+            poster="http://cdn.diariovasco.com/diariovasco/videos/orbital-reflect.png">
+            Tu navegador no soporta la reproducción de video.
+        </video>
+    </div>
+</figure>
+
+<script>
+    (function () {
+        const videos = document.querySelectorAll('.voc-video-wrapper-estandar video');
+
+        videos.forEach(video => {
+            video.muted = true;
+            video.setAttribute('muted', '');
+            video.playsInline = true;
+
+            const tryPlay = () => {
+                const playPromise = video.play();
+                if (playPromise && typeof playPromise.catch === 'function') {
+                    playPromise.catch(() => {});
+                }
+            };
+
+            if (video.readyState >= 2) {
+                tryPlay();
+            } else {
+                video.addEventListener('loadeddata', tryPlay, { once: true });
+            }
+
+            document.addEventListener('visibilitychange', () => {
+                if (!document.hidden) tryPlay();
+            });
+        });
+
+        document.addEventListener('play', function (e) {
+            const target = e.target;
+
+            if (!(target instanceof HTMLVideoElement)) return;
+            if (!target.closest('.voc-video-wrapper-estandar')) return;
+
+            videos.forEach(video => {
+                if (video !== target) {
+                    video.pause();
+                }
+            });
+        }, true);
+    })();
+</script>
+
+
+
+
+
