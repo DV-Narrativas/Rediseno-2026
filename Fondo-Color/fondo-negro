@@ -1,0 +1,92 @@
+<style>
+
+    .v-w {
+        background: #202020 !important;
+    }
+
+    .v-d-p,
+    .v-cmp-suh,
+    .v-cnt__t,
+    .v-cmp-crd .v-u__p span,
+    .v-a-t a {
+        color: #fff;
+    }
+
+    .v-ath__p--1,
+    .v-ath__p--2,
+    .v-ath__p--3,
+    .v-cmp-crd .v-u__p a,
+    .v-fc,
+    .v-tpc__l {
+        color: #bdbcbc;
+    }
+
+    .v-cmp-crd .v-u__l:before {
+        background: #fff;
+    }
+
+    .v-cnt--t3 {
+        border-bottom: 1px solid #fff;
+    }
+
+    .v-d-n {
+        border-top: 2px solid #fff;
+        border-bottom: 1px solid #fff;
+    }
+
+    .v-cnt {
+        border-top: 4px solid #fff;
+    }
+
+
+    .v-btn {
+        color: #fff;
+        border: 1px solid transparent;
+    }
+
+    .v-btn .v-i svg,
+    .v-btn .v-b-i svg {
+        fill: #bdbcbc;
+    }
+
+    .v-btn:hover {
+        color: #bdbcbc;
+        -webkit-text-decoration-color: #bdbcbc;
+        text-decoration-color: #bdbcbc;
+        border-color: transparent !important;
+    }
+
+    .v-btn:hover .v-i svg,
+    .v-btn:hover .v-b-i svg {
+        fill: #bdbcbc;
+    }
+
+    .v-btn--p1 {
+        color: #fff;
+        -webkit-text-decoration-color: #fff;
+        text-decoration-color: #fff;
+    }
+
+
+    .v-btn--p1 .v-i svg,
+    .v-btn--p1 .v-b-i svg {
+        fill: #fff;
+    }
+
+    .v-ath__b--4:focus {
+        border-color: #bdbcbc;
+    }
+
+    .v-ath__b--4 .line {
+        stroke: #bdbcbc;
+    }
+
+    .v-ath__b--4:hover {
+        color: #fff;
+        background: #bdbcbc;
+    }
+    .v-btn--p1:hover {
+    border-color: transparent !important;
+    }
+
+</style>
